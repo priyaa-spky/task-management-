@@ -1,0 +1,10 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/tasks?status=Pending&priority=High&search=Node&sort=dueDate
+method: GET
+queryParams:
+  status: Pending
+  priority: High
+  search: Node
+  sort: dueDate
+order: 7000

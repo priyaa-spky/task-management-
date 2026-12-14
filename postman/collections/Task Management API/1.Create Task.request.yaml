@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/tasks
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Complete Node.js Assignment\",\r
+
+    \  \"description\": \"Build a REST API using Express\",\r
+
+    \  \"priority\": \"High\",\r
+
+    \  \"status\": \"Pending\",\r
+
+    \  \"dueDate\": \"2026-12-20\"\r
+
+    }"
+order: 1000

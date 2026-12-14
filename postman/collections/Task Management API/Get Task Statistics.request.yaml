@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:5000/api/tasks/stats
+method: GET
+order: 8000
